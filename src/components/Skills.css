@@ -1,0 +1,63 @@
+.skills-container {
+  background: black;
+  padding: 60px 20px;
+  color: gold;
+  text-align: center;
+}
+
+.skills-title {
+  font-size: 2.5rem;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  color: gold;
+  text-shadow: 0 0 15px gold, 0 0 30px goldenrod;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  background: rgba(255, 215, 0, 0.05);
+  border-radius: 15px;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px gold;
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  display: block;
+  color: gold;
+  text-shadow: 0 0 10px goldenrod;
+}
+
+.skill-name {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.progress-bar {
+  height: 10px;
+  background: linear-gradient(90deg, gold, goldenrod);
+  border-radius: 5px;
+  box-shadow: 0 0 10px gold;
+  margin: 10px 0;
+}
+
+.percent {
+  font-size: 1rem;
+  margin-top: 5px;
+  color: gold;
+  text-shadow: 0 0 10px goldenrod;
+}
